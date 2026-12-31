@@ -6,6 +6,9 @@
 - PIN authentication uses the vendored Bouncy Castle J-PAKE implementation with its standard NIST 3072-bit group and SHA-256. The full TLS certificate hash is bound into the authenticated server participant ID. File metadata is sent only after mutual key confirmation.
 - Windows engine tests passed for successful transfers with four-digit pairing, incorrect PIN rejection, expiry, stale PIN rejection, rate-limit policy, refresh restrictions and recovery after a pause. Existing file-integrity, duplicate-name, zero-byte, Unicode, rejection, cancellation and interrupted-upload checks continue to pass.
 - Protocol 2 requires version 1.2 or later on both devices. Updates retain the existing device identity and files; PINs themselves are temporary.
+- Actual network attempts with three incorrect PINs activated the Windows receiver's pause; a new connection with the correct PIN was refused during that pause.
+- Windows-to-Android and Android-to-Windows protocol-2 J-PAKE pairing passed against the signed 1.2 APK in the emulator. Each direction transferred a 2,097,159-byte file and verified every byte.
+- Android instrumentation checks passed for exactly four ASCII digits, PIN expiry, stale PIN rejection, attempt limits and recovery. Windows UI checks also passed at all six normal/compact layout sizes, including real Accept/Decline transfers and restoring the minimized window.
 
 ## Version 1.1 interface update
 

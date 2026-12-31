@@ -1,0 +1,14 @@
+-keep class com.nexdrop.app.** { *; }
+-dontobfuscate
+# Optional JCE/provider integrations in the upstream library are unused on Android.
+-dontwarn org.bouncycastle.**
+-dontwarn javax.naming.**
+-dontwarn javax.security.**
+-dontwarn java.lang.management.**
+-dontwarn java.lang.invoke.**
+-dontwarn java.security.spec.EdEC**
+-dontwarn java.security.spec.NamedParameterSpec
+-dontwarn java.security.interfaces.EdEC**
+-dontwarn java.security.interfaces.XEC**
+-dontwarn java.security.spec.XEC**
+-dontwarn sun.**

@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.nexdrop.tests">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36" />
+    <application android:label="NexDrop Interop Tests" />
+    <instrumentation android:name="com.nexdrop.tests.InteropTest" android:targetPackage="com.nexdrop.app" android:label="NexDrop Interop" />
+</manifest>
